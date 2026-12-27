@@ -1,0 +1,15 @@
+resilience4j:
+  circuitbreaker:
+    instances:
+      courseService:
+        slidingWindowType: COUNT_BASED
+        slidingWindowSize: 5
+        minimumNumberOfCalls: 3
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s
+        permittedNumberOfCallsInHalfOpenState: 2
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,circuitbreakers

@@ -1,0 +1,7 @@
+{
+  "name": "typescript-practice",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"build": "tsc", "start": "node dist/index.js"},
+  "devDependencies": {"typescript": "^5.6.3"}
+}
